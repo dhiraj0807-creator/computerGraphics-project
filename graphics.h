@@ -1,4 +1,4 @@
-#ifndef GRAPHICS_H
+﻿#ifndef GRAPHICS_H
 #define GRAPHICS_H
 
 #include <glad/glad.h>
@@ -10,9 +10,7 @@ const int WINDOW_HEIGHT = 720;
 
 // Helper function to draw a pixel (inline for convenience)
 inline void drawPixel(int x, int y) {
-    glBegin(GL_POINTS);
-    glVertex2i(x, y);
-    glEnd();
+    glVertex2i(x, y);  // ✅ Only this, no glBegin/glEnd!
 }
 
 // Color setting helper
